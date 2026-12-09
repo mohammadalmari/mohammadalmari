@@ -11,10 +11,18 @@ constraints: data that can't leave the country, or servers with no internet at a
 - 🌍 Bilingual Arabic/English (RTL) products
 
 ### 🔨 Currently building
-- An Arabic/English document assistant with cited answers and an automated eval suite
 - An MCP toolkit that connects LLMs to Jira, Postgres and email, with permissions and audit logs
 
 ### 📂 Projects
+
+**📚 Bilingual Doc Agent**: an agent that answers questions over Arabic and
+English PDFs and spreadsheets, cites the exact document and page for every
+sentence, and refuses when the documents don't hold the answer. Hybrid search
+with re-ranking, a LangGraph agent, model-written SQL behind four guards, and
+an eval suite. Runs on Claude or fully offline on a local model.
+[API repo](https://github.com/mohammadalmari/bilingual-doc-agent-api) ·
+[Web repo](https://github.com/mohammadalmari/bilingual-doc-agent-web) ·
+[How I built it](https://draftwork-blog.netlify.app/posts/building-a-bilingual-document-agent-that-refuses-to-guess-4920a5)
 
 **📝 Draftwork Blog**: a multi-user blog built as groundwork for a FastAPI
 starter kit: auth with rotating refresh tokens, admin-managed roles and
